@@ -1,6 +1,6 @@
-# Bally/Sente SAC-I core for MiSTer
+# Bally Sente SAC-I core for MiSTer
 
-A MiSTer FPGA core for Bally/Sente's SAC-I arcade hardware (MAME's
+A MiSTer FPGA core for Bally Sente's SAC-I arcade hardware (MAME's
 `bally/balsente.cpp`), built with Quartus Prime 17.0.2 Lite for the DE10-nano.
 
 ## Contents
@@ -56,27 +56,27 @@ Sets with an `.mra` in `releases/` (clones in `releases/_alternatives/_<parent>/
 
 | Name | Year | Manufacturer | Controls | Notes |
 |-|-|-|-|-|
-| Chicken Shift (11/23/84) | 1984 | Bally/Sente | two buttons | plays on a DE10-nano, with sound |
-| Gimme A Break (7/7/85) | 1985 | Bally/Sente | trackball, one button, two players | |
-| Goalie Ghost | 1984 | Bally/Sente | trackball, two buttons, two players | |
-| Hat Trick (11/12/84) | 1984 | Bally/Sente | joystick, one button, two players | |
-| Mini Golf (set 1; 11/25/85; 10/8/85; cocktail, 10/18/85) | 1985 | Bally/Sente | trackball, one button; Start 1-4 pick the players | the cocktail set has a trackball each side |
-| Name That Tune (Bally, 3/31/86; 3/23/86) | 1986 | Bally/Sente | four buttons, two players | |
-| Off the Wall (Sente) (10/16/84) | 1984 | Bally/Sente | dial, two players | |
-| Snacks'n Jaxson | 1984 | Bally/Sente | trackball, one button | plays on a DE10-nano with the d-pad |
-| Snake Pit (and 9/14/84) | 1984 | Bally/Sente | trackball, one button | |
-| Stocker (3/19/85) | 1984 | Bally/Sente | steering wheel (a dial), one button | |
-| Street Football (11/12/86) | 1986 | Bally/Sente | analog stick, one button, two players | |
-| Toggle (prototype) | 1985 | Bally/Sente | joystick, one button, two players | |
-| Trivial Pursuit (Genus 2/12/85 and 12/14/84; Baby Boomer; Genus II; Young Players; All Star Sports; Volumen II and III, Spanish) | 1984-1987 | Bally/Sente | joystick, two buttons; Start 1-4 pick the players | |
-| Sente Diagnostic Cartridge | 1984 | Bally/Sente | joystick, one button, trackball | the board's own self-test |
-| Team Hat Trick (11/16/84) | 1984 | Bally/Sente | joystick, one button, four players | players 3 and 4 on the third and fourth controllers |
-| Grudge Match (v00.90; Italy; v00.80) | 1987 | Bally/Sente | steering wheel, one button, three players | wheels from the mouse, spinners, d-pads or sticks |
-| Spiker (6/9/86; 5/5/86; earliest) | 1986 | Bally/Sente | trackball, one button, two players | |
-| Rescue Raider (5/11/87 and stand-alone) | 1987 | Bally/Sente | two joysticks, one button | the right stick, or R Right/Left/Down/Up |
-| Stompin' (4/4/86 and prototype) | 1986 | Bally/Sente | eight foot pads, one button | the pads are the d-pad's eight directions |
-| Night Stocker (10/6/86 and 8/27/86) | 1986 | Bally/Sente | light gun, dial, one button | gun from the mouse, d-pad or left stick, with a crosshair |
-| Shrike Avenger (prototype) | 1986 | Bally/Sente | flight stick, four buttons | a second board with a 68000; Start presses both seat buttons |
+| Chicken Shift (11/23/84) | 1984 | Bally Sente | two buttons | plays on a DE10-nano, with sound |
+| Gimme A Break (7/7/85) | 1985 | Bally Sente | trackball, one button, two players | |
+| Goalie Ghost | 1984 | Bally Sente | trackball, two buttons, two players | |
+| Hat Trick (11/12/84) | 1984 | Bally Sente | joystick, one button, two players | |
+| Mini Golf (set 1; 11/25/85; 10/8/85; cocktail, 10/18/85) | 1985 | Bally Sente | trackball, one button; Start 1-4 pick the players | the cocktail set has a trackball each side |
+| Name That Tune (Bally, 3/31/86; 3/23/86) | 1986 | Bally Sente | four buttons, two players | |
+| Off the Wall (Sente) (10/16/84) | 1984 | Bally Sente | dial, two players | |
+| Snacks'n Jaxson | 1984 | Bally Sente | trackball, one button | plays on a DE10-nano with the d-pad |
+| Snake Pit (and 9/14/84) | 1984 | Bally Sente | trackball, one button | |
+| Stocker (3/19/85) | 1984 | Bally Sente | steering wheel (a dial), one button | |
+| Street Football (11/12/86) | 1986 | Bally Sente | analog stick, one button, two players | |
+| Toggle (prototype) | 1985 | Bally Sente | joystick, one button, two players | |
+| Trivial Pursuit (Genus 2/12/85 and 12/14/84; Baby Boomer; Genus II; Young Players; All Star Sports; Volumen II and III, Spanish) | 1984-1987 | Bally Sente | joystick, two buttons; Start 1-4 pick the players | |
+| Sente Diagnostic Cartridge | 1984 | Bally Sente | joystick, one button, trackball | the board's own self-test |
+| Team Hat Trick (11/16/84) | 1984 | Bally Sente | joystick, one button, four players | players 3 and 4 on the third and fourth controllers |
+| Grudge Match (v00.90; Italy; v00.80) | 1987 | Bally Sente | steering wheel, one button, three players | wheels from the mouse, spinners, d-pads or sticks |
+| Spiker (6/9/86; 5/5/86; earliest) | 1986 | Bally Sente | trackball, one button, two players | |
+| Rescue Raider (5/11/87 and stand-alone) | 1987 | Bally Sente | two joysticks, one button | the right stick, or R Right/Left/Down/Up |
+| Stompin' (4/4/86 and prototype) | 1986 | Bally Sente | eight foot pads, one button | the pads are the d-pad's eight directions |
+| Night Stocker (10/6/86 and 8/27/86) | 1986 | Bally Sente | light gun, dial, one button | gun from the mouse, d-pad or left stick, with a crosshair |
+| Shrike Avenger (prototype) | 1986 | Bally Sente | flight stick, four buttons | a second board with a 68000; Start presses both seat buttons |
 
 ### Out of scope for now
 
